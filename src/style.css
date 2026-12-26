@@ -30,3 +30,35 @@
 .about-hero-subtitle{min-height:29px}
 .about-hero-subtitle p{font:400 22px/1.35 Poppins,sans-serif}
 @media(max-width:760px){.theme-button .theme-label{display:none}.about-hero-title h1{font-size:32px}.about-hero-subtitle p{font-size:17px}.about-hero-ellipse{max-width:100%;left:50%}}
+
+/* Original contact variants: white, icon only at rest, icon + text on hover/focus. */
+.contact-button{gap:0;flex-shrink:0;min-width:42px;justify-content:flex-start;transition:none}
+.contact-button img{flex:0 0 24px;display:block}
+.contact-button .contact-label{display:none;font:400 18px/1.2 Poppins,sans-serif;white-space:nowrap}
+.contact-button:is(:hover,:focus-visible){background:#fafafa;box-shadow:0 4px 0 #151515;transform:none;filter:none;gap:8px;color:#151515}
+.contact-button:is(:hover,:focus-visible) .contact-label{display:block}
+[data-theme=dark] a.contact-button:hover{filter:none}
+.contact-button:active{transform:translateY(3px);box-shadow:0 1px 0 #151515}
+.back-link{color:var(--cta)}
+[data-theme=dark] .back-link{color:var(--accent)}
+.back-icon{display:block;flex:0 0 40px;width:40px;height:40px;background:currentColor;mask:url('/assets/ca07975e5be988de.svg') center/contain no-repeat}
+/* Case studies: preserve the Figma rhythm, and let long text grow rather than clip. */
+.case-main{overflow:visible}
+.case-content{min-width:0}
+.case-content>div{max-width:100%;min-width:0}
+.case-title{display:flex;align-items:center;min-height:50.41px;overflow:visible}
+.case-title-text{width:100%;min-width:0;line-height:1.25;overflow-wrap:break-word;white-space:normal}
+.case-title-text h1{line-height:1.25}
+.case-content .case-prose{width:100%;min-width:0;max-width:100%;height:auto;overflow-wrap:break-word}
+.case-content .case-section-title{width:100%;min-width:0;max-width:100%;height:auto;min-height:44.8px;white-space:normal;overflow-wrap:break-word}
+.case-figure-row{max-width:100%;min-width:0;flex-wrap:wrap}
+.case-content .case-fixed-figure{height:auto;max-width:100%;flex-shrink:0}
+.case-content .case-figure-row[class*="aspect-"]{aspect-ratio:auto}
+@media(max-width:760px){
+ .case-title{min-height:0}
+ .case-content .case-section-title{min-height:0}
+ .case-content .case-figure-row{gap:20px;flex-wrap:wrap}
+ .case-content .case-figure-row>.case-fixed-figure{max-width:100%}
+ .case-content .case-figure-row>div[class*="flex-[1_0_0]"]{flex:1 1 100%;width:100%}
+ .case-content .back-link{font-size:17px}
+}

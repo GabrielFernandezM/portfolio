@@ -78,22 +78,22 @@ export default function Elux() {
     <div className="page-root" data-node-id="1884:2213" data-name="Elux">
       <div className="page-stack" data-node-id="1884:2214">
         <SiteHeader />
-        <main id="main-content" className="main-content">
-        <div className="bg-[#fafafa] border-[#006d77] border-b-4 border-solid content-stretch flex flex-col gap-[36px] items-start px-[60px] py-[40px] relative shrink-0 w-full" data-node-id="1884:2216">
+        <main id="main-content" className="main-content case-main">
+        <div className="case-content bg-[#fafafa] border-[#006d77] border-b-4 border-solid content-stretch flex flex-col gap-[36px] items-start px-[60px] py-[40px] relative shrink-0 w-full" data-node-id="1884:2216">
           <BackLink />
-          <div className="h-[50.41px] overflow-clip relative shrink-0 w-[1206px]" data-node-id="1884:2218" data-name="Container">
-            <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] left-0 not-italic text-[#2b2b2b] text-[36px] top-[calc(50%-0.2px)] w-[889px]" data-node-id="1884:2219">
+          <div className="case-title relative shrink-0 w-full" data-node-id="1884:2218" data-name="Container">
+            <div className="case-title-text font-['Inter:Regular'] font-normal text-[#2b2b2b] text-[36px]" data-node-id="1884:2219">
               <h1 className="leading-[normal]">Electrolux (Home Applience) 2023</h1>
             </div>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[1234.7px] whitespace-pre-wrap" data-node-id="1884:2220">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[1234.7px] whitespace-pre-wrap" data-node-id="1884:2220">
             <p className="leading-[normal] mb-0">{`Electrolux in Brazil is a leading home appliance manufacturer, offering a wide range of products such as refrigerators, washing machines, and ovens. Known for `}</p>
             <p className="leading-[normal]">innovation and quality, the company serves both residential and commercial markets, focusing on energy efficiency and modern design.</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[min-content]" data-node-id="1884:2221">
+          <div className="case-section-title [word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[min-content]" data-node-id="1884:2221">
             <p className="leading-[normal]">What is Electrolux Cuida?</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content] whitespace-pre-wrap" data-node-id="1884:2222">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content] whitespace-pre-wrap" data-node-id="1884:2222">
             <p className="leading-[normal] mb-0">A post-sales website for registering products in exchange for benefits, making it easier and faster to request technical assistance and other Electrolux services.</p>
             <p className="leading-[normal] mb-0">​</p>
             <p className="leading-[normal] mb-0">It offers tips, content, and exclusive services in exchange for registration, fostering customer loyalty and reinforcing brand presence.</p>
@@ -103,7 +103,7 @@ export default function Elux() {
             <p className="leading-[normal] mb-0">{`Following, you will find the survey data, objectives, possible solutions, and the UX Writing process to address the problem. The UX Design process was handled by another professional in the field, working with `}</p>
             <p className="leading-[normal]">me, and therefore is not included here.</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[250.615px]" data-node-id="1884:2223">
+          <div className="case-section-title [word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[250.615px]" data-node-id="1884:2223">
             <p className="leading-[normal]">Working Method</p>
           </div>
           <div className="aspect-[1760/649.4099731445312] relative shrink-0 w-full" data-node-id="1884:2224" data-name="Untitled_2_ → S5sKMlmlcL96If24xyP89I6GuM.png">
@@ -111,12 +111,12 @@ export default function Elux() {
               <img alt="" className="absolute left-0 max-w-none size-full top-0" src={imgUntitled2S5SKMlmlcL96If24XyP89I6GuMPng} />
             </div>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content] whitespace-pre-wrap" data-node-id="1884:2225">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content] whitespace-pre-wrap" data-node-id="1884:2225">
             <p className="leading-[normal] mb-0">The second most common reason for visiting the site is people wanting to contact the brand, hence the special focus on this topic.</p>
             <p className="leading-[normal] mb-0">​</p>
             <p className="leading-[normal]">Before the process and changes, during the analyses, this was the contact section on the homepage. There was no dedicated contact page, and this section was closer to the footer.</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content]" data-node-id="1884:2226">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content]" data-node-id="1884:2226">
             <p className="leading-[normal] mb-0 whitespace-pre-wrap">Out of 3,356 responses, 686 were filtered and deemed relevant to the topic;</p>
             <p className="leading-[normal] mb-0 whitespace-pre-wrap">​</p>
             <ul className="list-disc mb-0">
@@ -145,10 +145,10 @@ export default function Elux() {
             <p className="leading-[normal] mb-0 whitespace-pre-wrap">{`Hypothesis: This term ("Contact Us") might cause confusion due to its broadness, potentially creating user expectations of finding more resources than the functionality in question;`}</p>
             <p className="leading-[normal] whitespace-pre-wrap">Other figures show: the contact section on the Electrolux Cuida site has been one of the most accessed in recent months, with a high average time on the page and high bounce rate</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[333.568px]" data-node-id="1884:2227">
+          <div className="case-section-title [word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[333.568px]" data-node-id="1884:2227">
             <p className="leading-[normal]">Defined Objectives</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content]" data-node-id="1884:2228">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content]" data-node-id="1884:2228">
             <p className="leading-[normal] mb-0 whitespace-pre-wrap">Provide contact information in a centralized, detailed, and clear manner;</p>
             <p className="leading-[normal] mb-0 whitespace-pre-wrap">​</p>
             <ul className="list-disc">
@@ -163,10 +163,10 @@ export default function Elux() {
               </li>
             </ul>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] whitespace-nowrap" data-node-id="1884:2229">
+          <div className="case-section-title [word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] whitespace-nowrap" data-node-id="1884:2229">
             <p className="leading-[normal]">The UX Writing Process</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content]" data-node-id="1884:2230">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[22px] w-[min-content]" data-node-id="1884:2230">
             <p className="leading-[normal] mb-0 whitespace-pre-wrap">Analysis of the term “Contact Us” and its secondary functionalities;</p>
             <p className="leading-[normal] mb-0 whitespace-pre-wrap">​</p>
             <ul className="list-disc">
@@ -193,10 +193,10 @@ export default function Elux() {
               </li>
             </ul>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[849.756px]" data-node-id="1884:2231">
+          <div className="case-section-title [word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal h-[44.8px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[32px] w-[849.756px]" data-node-id="1884:2231">
             <p className="leading-[normal]">Results</p>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[0px] w-[min-content]" data-node-id="1884:2232">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#2b2b2b] text-[0px] w-[min-content]" data-node-id="1884:2232">
             <ul className="list-disc">
               <li className="mb-0 ms-[calc(var(--list-marker-font-size,0)*1.5*1)]">
                 <span className="leading-[normal] text-[22px]">Reduced bounce rate by 20.7% and decreased average time on the page by 10 seconds in the first month;</span>
@@ -214,7 +214,7 @@ export default function Elux() {
               </li>
             </ul>
           </div>
-          <div className="[word-break:break-word] flex flex-col font-['Poppins:Regular'] h-[33px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[0px] w-[1246px]" data-node-id="1884:2233">
+          <div className="case-prose [word-break:break-word] flex flex-col font-['Poppins:Regular'] h-[33px] justify-center leading-[0] not-italic relative shrink-0 text-[#2b2b2b] text-[0px] w-[1246px]" data-node-id="1884:2233">
             <p className="text-[22px]">
               <span className="font-['Poppins:Bold'] leading-[normal]">Access the new page, which is now live</span>
               <span className="font-['Poppins:Regular'] leading-[normal]">{`: https://cuida.electrolux.com.br/contato`}</span>
