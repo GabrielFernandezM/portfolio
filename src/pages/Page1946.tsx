@@ -69,19 +69,14 @@ export default function AboutMe() {
       <div className="page-stack" data-node-id="1884:1947">
         <SiteHeader />
         <main id="main-content" className="main-content">
-        <div className="border-[#5bbcc6] border-b-4 border-solid content-stretch flex flex-col gap-[24px] h-[469px] items-center py-[36px] relative shrink-0" data-node-id="1884:1949">
-          <div className="absolute h-[210px] left-[509px] top-[305px] w-[364px]" data-node-id="1884:1950">
-            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+        <div className="about-hero border-[#5bbcc6] border-b-4 border-solid content-stretch flex flex-col gap-[24px] h-[469px] items-center py-[36px] relative shrink-0" data-node-id="1884:1949">
+          <div className="about-hero-ellipse absolute h-[210px] left-[509px] top-[305px] w-[364px]" data-node-id="1884:1950" aria-hidden="true" style={{maskImage: `url(${imgEllipse2})`}}>
           </div>
-          <div className="h-[50.41px] overflow-clip relative shrink-0 w-[1366px]" data-node-id="1884:1951" data-name="Container">
-            <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Urbanist:Regular'] font-normal justify-center leading-[0] left-[calc(50%-145.31px)] text-[#fafafa] text-[40px] top-[calc(50%-0.2px)] whitespace-nowrap" data-node-id="1884:1952">
-              <h1 className="leading-[normal]">Nice to meet you</h1>
-            </div>
+          <div className="about-hero-title" data-node-id="1884:1951" data-name="Container">
+            <h1 data-node-id="1884:1952">Nice to meet you</h1>
           </div>
-          <div className="h-[28.8px] overflow-clip relative shrink-0 w-[1366px]" data-node-id="1884:1953" data-name="Container">
-            <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Poppins:Regular'] h-[29px] justify-center leading-[0] left-[calc(50%-292.42px)] not-italic text-[#fafafa] text-[22px] top-[calc(50%-0.9px)] w-[586.17px]" data-node-id="1884:1954">
-              <p className="leading-[normal]">Let me tell something about me and my background</p>
-            </div>
+          <div className="about-hero-subtitle" data-node-id="1884:1953" data-name="Container">
+            <p data-node-id="1884:1954">Let me tell something about me and my background</p>
           </div>
           <div className="h-[354px] relative shrink-0 w-[278px]" data-node-id="1895:2655" data-name="ChatGPT Image 1 de set. de 2026, 10_30_11 2">
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
