@@ -14,8 +14,8 @@ export function SiteHeader(){
  </header>
 }
 const contacts = [
- { label: "Go to LinkedIn", icon: "a9dc5a9871e8a09a.png", href: "" },
- { label: "Send e-mail", icon: "f1419f465f5d0573.png", href: "" },
+ { label: "Go to LinkedIn", icon: "a9dc5a9871e8a09a.png", href: "https://www.linkedin.com/in/gabrielfernandezux/" },
+ { label: "Send e-mail", icon: "f1419f465f5d0573.png", href: "mailto:gfmesquita.91@gmail.com" },
 ];
 function ContactButtons(){
  return <>{contacts.map(({label, icon, href})=>{
