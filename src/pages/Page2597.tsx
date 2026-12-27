@@ -150,24 +150,24 @@ export default function Home() {
               </div>
             </a>
             <LogoClients className="h-[85px] relative shrink-0 w-[169px]" />
-            <a href="/projects/bar" aria-label="Read about Bar" className="block cursor-pointer h-[53px] overflow-clip relative shrink-0 w-[228px]" data-node-id="1884:2616" data-name="Logo.Clients">
+            <div role="img" aria-label="Bar Aberto" className="block h-[53px] overflow-clip relative shrink-0 w-[228px]" data-node-id="1884:2616" data-name="Logo.Clients">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogoClients} />
-            </a>
+            </div>
           </div>
           <div className="client-row content-stretch flex gap-[36px] items-center justify-center relative shrink-0 w-full" data-node-id="1884:2617">
             <LogoClients className="h-[41px] relative shrink-0 w-[258px]" property1="SBD.Black" />
             <a href="/projects/chatuba" aria-label="Read about Chatuba" className="block cursor-pointer h-[42px] relative shrink-0 w-[226px]" data-node-id="1884:2619" data-name="Logo.Clients">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogoClients1} />
             </a>
-            <a href="/projects/mis" aria-label="Read about Mis" className="block cursor-pointer h-[35px] overflow-clip relative shrink-0 w-[236px]" data-node-id="1884:2620" data-name="Logo.Clients">
+            <div role="img" aria-label="Mis Beneficios" className="block h-[35px] overflow-clip relative shrink-0 w-[236px]" data-node-id="1884:2620" data-name="Logo.Clients">
               <div className="absolute inset-0 overflow-clip" data-node-id="I1884:2620;1671:799" data-name="svg11541436345">
                 <div className="absolute inset-[0.02%_0]" data-node-id="I1884:2620;1671:800" data-name="Group">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup1} />
                 </div>
               </div>
-            </a>
+            </div>
             <LogoClients className="h-[62px] relative shrink-0 w-[92px]" property1="Tata.Black" />
-            <a href="/projects/dg" aria-label="Read about DG" className="block cursor-pointer h-[42px] overflow-clip relative shrink-0 w-[258px]" data-node-id="1884:2622" data-name="Logo.Clients">
+            <div role="img" aria-label="DeGuns" className="block h-[42px] overflow-clip relative shrink-0 w-[258px]" data-node-id="1884:2622" data-name="Logo.Clients">
               <div className="absolute contents inset-[0_71.84%_0_0]" data-node-id="I1884:2622;1671:814" data-name="Clip path group">
                 <div className="absolute inset-[0_71.84%_0_0] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[0px_0.001px] mask-size-[72.658px_42px]" data-node-id="I1884:2622;1671:817" style={{ maskImage: `url("${imgGroup2}")` }} data-name="Group">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup3} />
@@ -184,7 +184,7 @@ export default function Home() {
               <div className="absolute inset-[25.86%_0.13%_25.86%_48.83%]" data-node-id="I1884:2622;1671:832" data-name="Vector">
                 <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector2} />
               </div>
-            </a>
+            </div>
           </div>
         </div>
         </main>

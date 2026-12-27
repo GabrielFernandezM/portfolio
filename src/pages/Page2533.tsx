@@ -1,4 +1,4 @@
-import { SiteHeader, SiteFooter, BackLink } from "../shared";
+import { SiteHeader, SiteFooter, BackLink, SHOW_PENDING_CASES } from "../shared";
 const assetPathPrefix = "/assets";
 const imgProperty1PmFixoW = `${assetPathPrefix}/e1039441c180ffd0.png`;
 const imgProperty1CdColor = `${assetPathPrefix}/377adcd26bcad174.png`;
@@ -218,7 +218,7 @@ export default function Projects() {
               </div>
             </div>
           </div>
-          <div className="content-stretch flex gap-[54px] items-start relative shrink-0 w-full" data-node-id="1884:2575">
+          {SHOW_PENDING_CASES && (<div className="content-stretch flex gap-[54px] items-start relative shrink-0 w-full" data-node-id="1884:2575">
             <div className="content-stretch flex flex-[1_0_0] items-start min-w-px relative" data-node-id="1884:2576">
               <div className="content-stretch flex flex-[1_0_0] flex-col gap-[24px] items-start min-w-px relative" data-node-id="1884:2577" data-name="Content">
                 <div className="content-stretch flex h-[42px] items-center relative shrink-0" data-node-id="1884:2578">
@@ -319,7 +319,7 @@ export default function Projects() {
                 </a>
               </div>
             </div>
-          </div>
+          </div>)}
         </div>
         </main>
         <SiteFooter />

@@ -1,1 +1,37 @@
-{"framework":"vite","rewrites":[{"source":"/((?!assets/).*)","destination":"/index.html"}],"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]}]}
+{
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/((?!assets/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/projects/bar",
+      "destination": "/projects",
+      "permanent": false
+    },
+    {
+      "source": "/projects/mis",
+      "destination": "/projects",
+      "permanent": false
+    },
+    {
+      "source": "/projects/dg",
+      "destination": "/projects",
+      "permanent": false
+    }
+  ]
+}

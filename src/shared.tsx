@@ -1,5 +1,7 @@
 import { createContext, useContext } from "react";
 export type Theme = "light" | "dark";
+// Enable only after all three original Figma case pages are implemented.
+export const SHOW_PENDING_CASES = false;
 export const ThemeContext = createContext<{theme:Theme;toggle:()=>void}>({theme:"light",toggle:()=>{}});
 const asset=(file:string)=>"/assets/"+file;
 export function SiteHeader(){
